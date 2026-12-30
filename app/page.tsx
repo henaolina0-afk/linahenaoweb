@@ -26,7 +26,7 @@ export default function Inicio() {
               <Link href="/sobre-lina/" className="btn btn-line">Sobre Lina</Link>
             </div>
           </div>
-          <div className="foto">
+          <figure className="foto">
             <Image
               src="/img/hero-lina.webp"
               alt="Lina Henao, sentada al aire libre frente a un jardín, con camisa blanca"
@@ -35,7 +35,8 @@ export default function Inicio() {
               priority
               sizes="(min-width: 900px) 600px, 100vw"
             />
-          </div>
+            <figcaption>Foto: Mauricio Cuartas</figcaption>
+          </figure>
         </div>
       </section>
 

@@ -47,9 +47,9 @@ export const LIBROS: Libro[] = [
     ],
     compra: [
       { tienda: "librosmarket", texto: "Comprar en Libros.Market", url: "https://libros.market/libro/sobrevivir-no-es-vivir" },
+      { tienda: "amazon", texto: "Amazon", url: "https://www.amazon.com/dp/B0HSYQ26ST" },
       { tienda: "firmado", texto: "Ejemplar firmado (Colombia)", url: FIRMADO },
     ],
-    pendiente: "Enlace de Amazon (el libro se está subiendo)",
   },
   {
     slug: "esencia-voz-y-expresion",

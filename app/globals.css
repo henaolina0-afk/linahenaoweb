@@ -121,6 +121,7 @@ em, i { font-style: italic; }
 .hero .lead { font-size: 18px; color: #3b3936; max-width: 30em; margin-bottom: 26px; }
 /* Las fotos se muestran en su proporción: nunca se recorta a Lina */
 .hero .foto img { width: 100%; height: auto; }
+.hero .foto figcaption { margin-top: 8px; font-family: var(--f-ui), sans-serif; font-size: 13.5px; color: var(--piedra); }
 
 /* DESTACADO SOBREVIVIR */
 .feature { background: var(--c-noche); color: var(--c-crema); }
